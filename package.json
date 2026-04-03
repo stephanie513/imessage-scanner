@@ -1,0 +1,22 @@
+{
+  "name": "imessage-scanner",
+  "version": "1.0.0",
+  "description": "Scan iMessages for actionable tasks using Claude AI",
+  "private": true,
+  "scripts": {
+    "scan": "tsx imessage-tasks.ts",
+    "scan:dry": "tsx imessage-tasks.ts --dry-run",
+    "setup": "chmod +x setup-launchagent.sh && ./setup-launchagent.sh"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
